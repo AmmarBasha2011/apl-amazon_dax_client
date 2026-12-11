@@ -1,0 +1,20 @@
+{
+  "name": "amazon_dax_client",
+  "package": "amazon_dax_client",
+  "version": "1.0.0",
+  "title": "مكتبة amazon_dax_client للغة APL",
+  "description": "مكتبة amazondax للغة APL. كلمات عربية للغة APL تلف حزمة amazondax.",
+  "entry": "amazon_dax_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "amazon_dax_client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "amazon_dax_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-amazon_dax_client"
+}
